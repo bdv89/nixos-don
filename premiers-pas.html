@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Premiers pas sur ce PC</title>
+<style>
+  body { font-family: "Noto Sans", Arial, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem;
+         line-height: 1.5; color: #222; background: #fff; }
+  h1 { font-size: 1.7rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 2px solid #3daee9; padding-bottom: .2rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid #ddd; vertical-align: top; }
+  th { background: #f3f6f9; }
+  kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 4px; padding: 0 .35rem;
+        font-family: inherit; font-size: .9em; background: #fafafa; }
+  .note { background: #f3f6f9; border-left: 4px solid #3daee9; padding: .6rem .9rem; }
+  @media print { body { margin: 0; } h2 { break-after: avoid; } }
+</style>
+</head>
+<body>
+
+<h1>Premiers pas sur ce PC</h1>
+<p class="note"><strong>En cas de problème, contactez :</strong> <!-- CONTACT --> (à compléter)</p>
+<p>Ce PC fonctionne sous Linux, avec le bureau <strong>KDE Plasma</strong>. Il ressemble beaucoup à Windows :
+la barre des tâches est en bas, le menu Démarrer en bas à gauche, l'horloge et les icônes (Wi-Fi, son, batterie)
+en bas à droite. Cette page explique les quelques différences.</p>
+
+<h2>Où trouver quoi</h2>
+<table>
+  <tr><th>Sous Windows</th><th>Ici</th></tr>
+  <tr><td>Menu Démarrer</td><td>Bouton en bas à gauche, ou touche <kbd>⊞ Win</kbd>. Tapez le nom d'une application pour la trouver.</td></tr>
+  <tr><td>Explorateur de fichiers</td><td><strong>Dolphin</strong> (icône de dossier), ou <kbd>⊞ Win</kbd> + <kbd>E</kbd></td></tr>
+  <tr><td>Paramètres / Panneau de configuration</td><td><strong>Configuration du système</strong> (dans le menu). Une barre de recherche en haut à gauche trouve n'importe quel réglage.</td></tr>
+  <tr><td>Gestionnaire des tâches</td><td><strong>Surveillance du système</strong> : <kbd>⊞ Win</kbd> + <kbd>Échap</kbd></td></tr>
+  <tr><td>Microsoft Store</td><td><strong>Discover</strong> (icône de sac de courses)</td></tr>
+  <tr><td>Word, Excel, PowerPoint</td><td><strong>LibreOffice</strong> Writer, Calc, Impress</td></tr>
+  <tr><td>Outlook</td><td><strong>Thunderbird</strong>, ou votre messagerie dans Firefox (outlook.office.com, Gmail…)</td></tr>
+  <tr><td>Teams, Office en ligne</td><td>Dans Firefox : teams.microsoft.com, office.com</td></tr>
+  <tr><td>Lecteur PDF</td><td><strong>Okular</strong> (s'ouvre tout seul en double-cliquant un PDF)</td></tr>
+  <tr><td>Calculatrice</td><td><strong>KCalc</strong></td></tr>
+  <tr><td>Numériser (scanner)</td><td><strong>Skanpage</strong></td></tr>
+  <tr><td>Edge / Chrome</td><td><strong>Firefox</strong>, avec un bloqueur de publicités (uBlock Origin) déjà installé</td></tr>
+  <tr><td>Lecteur multimédia</td><td><strong>VLC</strong></td></tr>
+  <tr><td>Outil Capture d'écran</td><td><strong>Spectacle</strong> : touche <kbd>Impr écran</kbd></td></tr>
+  <tr><td>Bibliographie</td><td><strong>Zotero</strong>, avec le bouton « Enregistrer dans Zotero » dans Firefox</td></tr>
+</table>
+
+<h2>Raccourcis clavier (les mêmes que sous Windows)</h2>
+<table>
+  <tr><td><kbd>⊞ Win</kbd> + <kbd>L</kbd></td><td>Verrouiller l'écran</td></tr>
+  <tr><td><kbd>⊞ Win</kbd> + <kbd>D</kbd></td><td>Afficher le bureau</td></tr>
+  <tr><td><kbd>⊞ Win</kbd> + <kbd>V</kbd></td><td>Historique du presse-papiers</td></tr>
+  <tr><td><kbd>Alt</kbd> + <kbd>Tab</kbd></td><td>Passer d'une fenêtre à l'autre</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>V</kbd> / <kbd>X</kbd> / <kbd>Z</kbd></td><td>Copier / coller / couper / annuler</td></tr>
+  <tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Suppr</kbd></td><td>Écran de déconnexion, redémarrage, arrêt</td></tr>
+</table>
+
+<h2>Les documents Word et Excel</h2>
+<p>LibreOffice ouvre et enregistre les fichiers <code>.docx</code>, <code>.xlsx</code> et <code>.pptx</code>.
+Les polices de Microsoft (Calibri, Arial, Times New Roman…) sont installées, la mise en page est donc conservée.</p>
+<p class="note">Quand vous enregistrez un fichier Word, LibreOffice demande s'il faut garder ce format :
+cliquez sur <strong>« Utiliser le format Word 2007-365 ! »</strong> si vous le renvoyez à quelqu'un qui utilise Microsoft Office.</p>
+
+<h2>Installer une application</h2>
+<p>Discover affiche parfois des mises à jour, y compris pour le « micrologiciel » (BIOS) du PC : vous pouvez
+les accepter ou les ignorer, le PC se met de toute façon à jour seul.</p>
+<p>Ouvrez <strong>Discover</strong>, cherchez l'application (Spotify, Zoom, GIMP…) et cliquez sur
+<strong>Installer</strong>. Ne téléchargez pas de fichiers <code>.exe</code> : ils sont faits pour Windows et ne
+fonctionnent pas ici.</p>
+
+<h2>Mises à jour</h2>
+<p>Le PC se met à jour seul chaque semaine, quand il est allumé et connecté à Internet. Quand une mise à jour
+est prête, une notification vous demande de <strong>redémarrer</strong> : faites-le quand cela vous arrange
+(fermer le capot ne suffit pas).
+Les mises à jour du système s'appliquent au <strong>redémarrage suivant</strong> ; celles des applications
+installées avec Discover, au prochain lancement de l'application.</p>
+<p class="note">Si quelque chose ne marche plus après une mise à jour, redémarrez et, dans le menu noir qui
+s'affiche au démarrage (il ne reste que 5 secondes : appuyez sur la flèche <kbd>↓</kbd> dès qu'il apparaît),
+choisissez la ligne juste en dessous de la première (la version précédente).
+Ce choix ne vaut que pour ce démarrage : refaites-le à chaque fois et prévenez la personne qui s'occupe du PC.
+Le rappel « Mises à jour prêtes » s'affiche alors : c'est normal tant que vous utilisez l'ancienne version.
+Si l'écran de connexion n'apparaît plus du tout, éteignez en maintenant le bouton d'alimentation 10 secondes,
+puis rallumez : après trois essais ratés, le PC revient tout seul à la version précédente.</p>
+
+<h2>Au démarrage : la phrase du disque</h2>
+<p>Le disque est chiffré : sans la phrase de passe, personne ne peut lire vos fichiers, même en volant le PC.
+À chaque démarrage, un écran demande cette phrase <strong>avant</strong> l'écran de connexion. Tapez-la puis
+<kbd>Entrée</kbd> (rien ne s'affiche pendant la frappe, c'est normal). <strong>Gardez le papier où elle est
+écrite en lieu sûr</strong>, à part du PC : si elle est perdue, le contenu du disque l'est aussi.</p>
+
+<h2>Mot de passe</h2>
+<p>Changez le mot de passe de départ dès la première utilisation : <strong>Configuration du système →
+Utilisateurs → Modifier le mot de passe</strong>. <strong>Notez-le dans un endroit sûr</strong> : sans lui,
+personne ne peut vous aider à distance. Le même mot de passe sert à ouvrir la session et à
+confirmer les opérations d'administration.</p>
+<p>Juste après, KDE propose de modifier aussi le mot de passe du <strong>portefeuille</strong> (le coffre où
+sont gardés les mots de passe Wi-Fi et VPN) : acceptez.</p>
+
+<h2>Clés USB, disques, réseau</h2>
+<ul>
+  <li>Une clé USB ou un disque branché apparaît dans la barre des tâches et dans Dolphin, à gauche.
+      Les clés formatées sous Windows fonctionnent. Un disque venant d'un PC Windows mal éteint
+      peut refuser de s'ouvrir : sur le PC Windows, éteignez en maintenant <kbd>Maj</kbd> enfoncée pendant
+      que vous cliquez sur « Arrêter », puis rebranchez-le ici.</li>
+  <li>Les fichiers téléchargés avec Firefox vont dans le dossier <strong>Téléchargements</strong>.</li>
+  <li>Le Wi-Fi se choisit dans l'icône réseau en bas à droite.</li>
+  <li>Un dossier partagé du réseau s'ouvre dans Dolphin en tapant son adresse dans la barre du haut,
+      sous la forme <code>smb://serveur/dossier</code>.</li>
+  <li>Les imprimantes du réseau sont en général détectées seules : <strong>Configuration du système →
+      Imprimantes</strong>.</li>
+</ul>
+
+<h2>Zotero et LibreOffice</h2>
+<p>Zotero s'installe tout seul au premier démarrage connecté à Internet (il apparaît dans le menu après
+quelques minutes). Le module qui insère les citations dans LibreOffice Writer est installé avec vous le jour de la remise du PC.
+Il apparaît alors dans Writer comme une barre d'outils Zotero.</p>
+
+<h2>Le réseau du travail (VPN)</h2>
+<p>Une seule fois au début : <strong>Configuration du système → Wi-Fi et Internet → Travail (VPN)</strong>,
+écrivez votre identifiant dans <strong>Nom d'utilisateur</strong>, puis <strong>Appliquer</strong>.</p>
+<p>Ensuite, cliquez sur l'icône réseau en bas à droite, puis sur <strong>« Travail (VPN) »</strong>. La première fois,
+une fenêtre demande votre mot de passe et la clé IPsec (« clé pré-partagée ») fournis par le service
+informatique ; ils sont ensuite retenus. Les dossiers partagés du travail ne sont accessibles que quand le VPN est connecté
+(ou sur le Wi-Fi du travail).</p>
+
+<h2>Sauvegarder vos documents</h2>
+<p>Ouvrez <strong>Sauvegardes</strong> (Déjà Dup) dans le menu (tapez « Sauvegardes »), choisissez une clé USB, un disque externe ou
+un stockage en ligne, et activez la sauvegarde automatique. Sans sauvegarde, une panne du disque fait perdre
+vos fichiers.</p>
+
+<h2>Éteindre et redémarrer</h2>
+<p>Menu Démarrer → bouton <strong>Éteindre</strong> (en bas à droite du menu), ou <kbd>Ctrl</kbd> + <kbd>Alt</kbd> +
+<kbd>Suppr</kbd>. Fermer le capot met le PC en veille.</p>
+
+<h2>Besoin d'aide</h2>
+<p>Pour qu'on vous aide à distance, ouvrez <strong>RustDesk</strong> dans le menu Démarrer. Il affiche un
+<strong>identifiant</strong> et un <strong>mot de passe</strong> : dictez-les à la personne qui vous aide.
+Acceptez ensuite les fenêtres d'autorisation qui s'affichent (partage de l'écran, puis contrôle).
+Fermez RustDesk quand c'est fini : plus personne ne peut alors se connecter.</p>
+<p class="note"><strong>Attention aux arnaques :</strong> n'ouvrez RustDesk que lorsque c'est <em>vous</em> qui
+avez demandé de l'aide à une personne que vous connaissez. Ne donnez jamais l'identifiant à quelqu'un qui vous
+appelle ou vous écrit en se présentant comme un « support technique ».</p>
+
+</body>
+</html>
